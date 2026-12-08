@@ -1,0 +1,21 @@
+{
+  "name": "@jistudiodev/vinted-scraper-api",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js & Python SDK + n8n workflow for Vinted Marketplace Scraper (18+ EU, UK, US & AU domains)",
+  "type": "module",
+  "main": "./node/index.mjs",
+  "keywords": [
+    "vinted",
+    "vinted-scraper",
+    "vinted-api",
+    "apify",
+    "fashion-resale",
+    "secondhand-ecommerce"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jistudiodev/vinted-scraper-api.git"
+  },
+  "homepage": "https://apify.com/jistudio/vinted-scraper"
+}

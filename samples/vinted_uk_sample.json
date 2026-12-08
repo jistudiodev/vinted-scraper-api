@@ -1,0 +1,23 @@
+[
+  {
+    "recordType": "listing",
+    "itemId": "11130523300",
+    "title": "Nike dunk trainers",
+    "price": 9,
+    "serviceFee": 1.15,
+    "totalPrice": 10.15,
+    "currency": "GBP",
+    "brand": "Nike",
+    "size": "8",
+    "condition": "Very good",
+    "favouriteCount": 11,
+    "isPromoted": false,
+    "photoCount": 1,
+    "sellerId": "3173819649",
+    "sellerIsBusiness": false,
+    "sellerProfileUrl": "https://www.vinted.co.uk/member/3173819649",
+    "country": "uk",
+    "domain": "www.vinted.co.uk",
+    "url": "https://www.vinted.co.uk/items/11130523300-nike-dunk-trainers"
+  }
+]
